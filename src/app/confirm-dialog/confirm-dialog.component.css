@@ -1,0 +1,57 @@
+.confirm-dialog {
+  width: 360px;
+  padding: 20px;
+
+  box-sizing: border-box;
+
+  background: white;
+}
+
+.confirm-message {
+  font-size: 13px;
+  line-height: 1.6;
+
+  margin-bottom: 15px;
+}
+
+.confirm-message span {
+  margin-left: 4px;
+  margin-right: 4px;
+
+  word-break: break-all;
+}
+
+.dialog-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.btn-confirm,
+.btn-cancel {
+  border: none;
+  border-radius: 4px;
+
+  padding: 6px 14px;
+
+  color: white;
+  font-size: 12px;
+
+  cursor: pointer;
+}
+
+.btn-confirm {
+  background: #008fc5;
+}
+
+.btn-confirm:hover {
+  background: #00749f;
+}
+
+.btn-cancel {
+  background: #ff0000;
+}
+
+.btn-cancel:hover {
+  background: #cc0000;
+}

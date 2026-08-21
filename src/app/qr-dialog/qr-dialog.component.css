@@ -1,0 +1,24 @@
+.qr-dialog {
+  width: 320px;
+  padding: 20px;
+  box-sizing: border-box;
+  text-align: center;
+  overflow: hidden;
+}
+
+.qr-image {
+  width: 200px;
+  height: 200px;
+
+  max-width: 100%;
+
+  object-fit: contain;
+
+  display: block;
+  margin: 0 auto 15px;
+}
+
+.dialog-footer {
+  display: flex;
+  justify-content: flex-end;
+}

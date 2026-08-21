@@ -1,0 +1,35 @@
+<div class="confirm-dialog">
+
+  <div class="confirm-message">
+    <strong>
+      ต้องการลบข้อมูล รหัสสินค้า
+    </strong>
+
+    <span>
+      {{ data.productCode }}
+    </span>
+
+    <strong>
+      หรือไม่ ?
+    </strong>
+  </div>
+
+  <div class="dialog-footer">
+
+    <button
+      type="button"
+      class="btn-confirm"
+      (click)="confirm()">
+      ตกลง
+    </button>
+
+    <button
+      type="button"
+      class="btn-cancel"
+      (click)="cancel()">
+      ยกเลิก
+    </button>
+
+  </div>
+
+</div>
